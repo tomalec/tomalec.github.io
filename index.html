@@ -33,8 +33,11 @@
 	<meta name="twitter:creator" content="@tomalecpl" />
 
 	<style>
+	html {
+		color-scheme: light dark;
+	}
+
 	body {
-		color: #45484d;
 		display: grid;
 		grid-template: "profile main"/ auto 1fr;
 		padding: 1em;
@@ -66,7 +69,7 @@
 
 	body>.avatar {
 		grid-area: profile;
-		border: 1px solid #f2f3f3;
+		border: 1px solid var(--color-border-muted);
 		border-radius: 50%;
 		grid-row: 1 / -1;
 	}
